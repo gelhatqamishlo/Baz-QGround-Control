@@ -16,13 +16,20 @@ Item {
     property alias specificVehicleForCard:  factValueGrid.specificVehicleForCard
 
     Rectangle {
-        id:         backgroundRect
-        width:      control.width + extraWidth
-        height:     control.height
-        color:      qgcPal.window
-        radius:     ScreenTools.defaultFontPixelWidth / 2
-        opacity:    0.75
-    }
+    id: backgroundRect
+
+    width: control.width + extraWidth
+    height: control.height
+
+    color: "#101820"
+
+    radius: 12
+
+    opacity: 0.94
+
+    border.width: 1
+    border.color: "#354451"
+}
 
     ColumnLayout {
         id:                 mainLayout
